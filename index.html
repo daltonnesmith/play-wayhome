@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08191f">
+  <title>Wayhome: Wayfinders | Download the Windows game</title>
+  <meta name="description" content="Choose a Rogue, Warrior, or Wizard and light the Lantern Road. A single-player adventure for Windows. Download one file and play offline.">
+  <meta property="og:title" content="Wayhome: Wayfinders">
+  <meta property="og:description" content="Birchwatch's beacon has gone dark. Choose your class and light the road home. Download the game for Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daltonnesmith.github.io/play-wayhome/">
+  <meta property="og:image" content="https://daltonnesmith.github.io/play-wayhome/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A Warrior, Rogue and Wizard at the lantern-lit gate of Birchwatch.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/sigil.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <header>
+        <span class="brand"><img src="assets/sigil.png" width="43" height="43" alt="">The Hollow Throne</span>
+        <nav aria-label="Player guide">
+          <a href="#gameplay">Gameplay</a>
+          <a href="#controls">Controls</a>
+        </nav>
+      </header>
+      <img class="cover" src="assets/hero.webp" width="1600" height="900" fetchpriority="high" alt="Three adventurers carrying lanterns outside the gate of Birchwatch at sunset.">
+      <section class="intro" aria-labelledby="title">
+        <h1 id="title">Wayhome <span>Wayfinders</span></h1>
+        <p class="story">The beacon at Birchwatch has gone dark. Choose a Rogue, Warrior, or Wizard and light the road home.</p>
+        <a class="download" href="https://github.com/daltonnesmith/play-wayhome/releases/latest/download/Wayfinders.exe" aria-describedby="platform">
+          <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/>
+          </svg>
+          Download game
+        </a>
+        <p id="platform">Windows 64-bit <span>&#9670;</span> 175 MB <span>&#9670;</span> Single player</p>
+        <p class="launch">Open <strong>Wayfinders.exe</strong> to play. No installation or sign-in.</p>
+      </section>
+    </div>
+    <div class="guide">
+      <section id="gameplay">
+        <h2>Watch the first steps</h2>
+        <video controls playsinline preload="none" width="1280" height="720" poster="assets/poster.webp" aria-label="57 seconds of gameplay with music and game sounds">
+          <source src="assets/gameplay.mp4" type="video/mp4">
+          <a href="assets/gameplay.mp4">Watch gameplay</a>
+        </video>
+      </section>
+      <section id="controls">
+        <h2>On the Lantern Road</h2>
+        <p>Ask Fen to lead the way or follow the gold diamond to your mentor. Each class has its own quest and autosave.</p>
+        <table>
+          <thead><tr><th scope="col">Action</th><th scope="col">Keyboard</th><th scope="col">Xbox pad</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Move</th><td>WASD</td><td>Left stick</td></tr>
+            <tr><th scope="row">Sprint</th><td>Hold Shift</td><td>Click LS</td></tr>
+            <tr><th scope="row">Talk / take</th><td>E</td><td>A</td></tr>
+            <tr><th scope="row">Attack</th><td>X</td><td>X</td></tr>
+            <tr><th scope="row">Follow / stop</th><td>Enter</td><td>D-pad Up</td></tr>
+            <tr><th scope="row">Map</th><td>F1</td><td>View</td></tr>
+          </tbody>
+        </table>
+        <a href="controls.txt">Full controls and class guide <span aria-hidden="true">&rarr;</span></a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <details>
+      <summary>Download details and ZIP version</summary>
+      <p>Use a 64-bit Windows PC with a Vulkan-capable graphics driver. The game runs offline. Saves stay on your PC.</p>
+      <p>This build isn't code-signed, so Windows may show an unknown publisher. The <a href="https://github.com/daltonnesmith/play-wayhome/releases/latest">GitHub release</a> lists the file checksums.</p>
+      <p>Prefer an archive? <a href="https://github.com/daltonnesmith/play-wayhome/releases/latest/download/Wayfinders-Windows-x64.zip">Download the ZIP</a> (100 MB), extract it, and open <strong>Wayfinders.exe</strong>.</p>
+    </details>
+    <div class="credits">
+      <span>Wayhome: Wayfinders</span>
+      <a href="credits/sound.txt">Sound credits</a>
+      <a href="credits/godot.txt">Godot license</a>
+      <a href="credits/third-party.txt">Third-party notices</a>
+    </div>
+  </footer>
+</body>
+</html>

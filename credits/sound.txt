@@ -1,0 +1,111 @@
+WAYFARER'S REST | BELL GARDEN | SOUND EFFECTS
+
+sun_on_old_stone.ogg is an original 64-second exploration score created
+for this game. Ambience\courtyard_rain.ogg is an original 17-second loop
+made from filtered noise and synthesized drops. No external samples in either.
+The CC0 source notes below cover the eight step variants, water and ivy.
+
+lanterns_after_dusk.wav | 60 s, stereo PCM16, 48 kHz
+Night score adapted from the creator's supplied ElevenLabs recording.
+The last measure uses matching beats from earlier in the same recording.
+Gain matched to Sun on Old Stone. Both themes use forward loops over
+the entire recording, with normalization off. In this build only, the
+day score uses a 48 kHz stereo Vorbis copy of the 64-second PCM master.
+The interior reuses the stone steps, hinge, bell, arch drips and cascade.
+
+Field Kit: kit\leaf.wav and kit\chime.wav are original menu sounds.
+They use filtered noise and short sine tones, with no third-party samples.
+
+Wayfire: ring\draw_bow.wav, bowstring.wav and starbolt.wav are original
+32 kHz mono cues made with filtered noise, plucked partials and pitch
+sweeps. No external samples.
+
+Lantern Run: ring\swing.wav, contact.wav, tell.wav, impact.wav and
+deflect.wav are original pitched sweeps, filtered noise and bell tones.
+Afterglow: ring\slip.wav, echo.wav, ripple.wav and bell_clear.wav are
+original 32 kHz mono effects made with filtered noise, sine partials and
+pitch sweeps. The falling bells use the ripple with a different pitch
+per marker. No additional recordings or sound libraries were used.
+ring\roll.wav combines original synthesized cloth, strap and impact layers
+with edited worn_stone steps (Joseph Sardin / BigSoundBank, CC0, 0606
+and 0179 below). The 415 ms clip is pitched to the combat roll.
+ring\shadow_step.wav is an original 32 kHz mono cue made with filtered
+noise and two pitch sweeps. No samples or external recordings.
+
+Tempered: ring\shell.wav and ring\bronze.wav are original 44.1 kHz
+mono layers for confirmed sword hits. Shell uses filtered noise and
+short pitch sweeps; bronze uses decaying, detuned sine partials.
+Neither uses a sample or changes the enemy attack cues.
+
+Dawncoil: ring\unsheathe.wav and ring\sunbreak.wav are original 32 kHz
+mono cues for the scabbard release and full charge. Both use synthesized
+partials and the draw adds filtered noise. No external samples.
+
+Driftglass: ring\starfall.ogg, ring\rimebloom.ogg and ring\stormchain.ogg
+are original synthesized one-shots. Pitched showers, tuned glass tones
+and gated noise accompany the three casts. No recorded samples.
+
+Ironwatch: ring\shield.wav is an original 44.1 kHz mono impact.
+Damped metallic partials, a lower wooden knock and a short noise burst
+play only when the compass shield catches a blow. No recorded samples.
+
+Ambience\arch_drips.ogg | 19 s, stereo Vorbis, 48 kHz
+Original synthesized runoff for the stone arch. Irregular drops, fine
+splashes and short stereo reflections made from filtered noise and
+damped oscillators. No recordings, sound libraries or external samples.
+Godot: import with Loop enabled and Loop Offset 0 s. The mixer brings
+this layer up in the passage and adds a quieter bed in outdoor rain.
+
+Footsteps\worn_stone_01.wav through worn_stone_08.wav
+Eight separate soft-boot effects, 48 kHz mono PCM16, 242-267 ms.
+Use once per foot plant, rotating or shuffling without immediate repeats.
+These are designed boot sounds, not recordings of a specified boot model.
+Each pairs an outdoor shoe-on-stone contact with a different low-passed
+soft-sole recording. Transients softened, levels matched, short fades.
+No pitch copies, added reverb, music or previous pack clips.
+
+Ambience\garden_cascade.ogg | 21 s, mono Vorbis, 48 kHz
+Point source: a small wash-house fall over a quieter mill cascade. Filtered
+and crossfaded over 3 s. Position this at the waterfall, not on the player.
+
+Ambience\ivy_breeze.ogg | 37 s, stereo Vorbis, 48 kHz
+Background: a gentle passage of real wind in a shrub, used to suggest ivy.
+Low rumble reduced, with a 4 s crossfade. Keep the stereo bed low.
+The differing loop lengths prevent the water and wind repeating together
+until 12 min 57 s when started simultaneously at normal speed.
+
+Godot: leave Loop and Normalize off on one-shot effects WAVs.
+Set Loop on and Loop Offset to 0 s on the Ogg files, then reimport.
+https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_audio_samples.html
+
+RECORDINGS AND LICENSE
+All five recordings: Joseph SARDIN / BigSoundBank. Checked 2026-12-23.
+Each linked sound page identifies its author and states "CC0 (public domain)".
+The site's license page identifies CC0 1.0 Universal and permits adaptation,
+redistribution and commercial use. Credit is optional.
+https://bigsoundbank.com/licenses.html
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Footsteps
+  0606  Step, Shoe on Stone Staircase (outdoor, Ogg)
+  https://bigsoundbank.com/step-shoe-on-stone-staircase-s0606.html
+  0179  Steps (slipper on tiling) (studio, Ogg)
+  https://bigsoundbank.com/steps-slipper-on-tiling-s0179.html
+  Take       01      02      03      04      05      06      07      08
+  0606 s 20.719  21.314  22.498  23.101  23.693  24.857  25.424  17.270
+  0179 s  1.545   2.977   0.074   4.343   7.263   5.797  11.363   8.564
+  Times are the approximate first contacts in the source audio.
+
+Garden cascade
+  0996  Mini waterfall (Ogg, 1.0-25.0 s)
+  https://bigsoundbank.com/mini-waterfall-s0996.html
+  0507  Small Cascade (Ogg, 1.8-25.8 s)
+  https://bigsoundbank.com/small-cascade-s0507.html
+
+Ivy breeze
+  0907  Wind in shrub (stereo MP3, 131.8-172.8 s)
+  https://bigsoundbank.com/wind-in-shrub-s0907.html
+
+Audition (separate, not a game asset): 0:00 steps, 0:04 water, 0:08 ivy,
+0:12 combined, 0:20 end. The solo water and ivy cues cross the actual loop
+boundaries at 0:06 and 0:10. Solo ambience is lifted for clarity.

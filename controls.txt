@@ -1,0 +1,106 @@
+THE HOLLOW THRONE    /    GOLDMERE
+WAYHOME    -    WAYFINDERS
+
+Windows 64-bit: click Download game, then open Wayfinders.exe. The
+portable release contains the full game. No install, account, separate
+asset pack, Godot download or internet connection is needed to play.
+If using the ZIP, extract it first. Your saves stay on this PC.
+
+FIND YOUR MENTOR
+Ask Fen about the road after choosing your class. You're in Hearthcross
+on the southern edge of Goldmere, in the kingdom of Aurelmont. Follow
+your mentor's directions or choose Lead the way. Enter or D-pad Up
+starts and stops the walk. Move the stick or use WASD to take over.
+
+The top-left map faces north. The white arrow shows your position and
+heading, cyan dots are people, white doorways mark entrances and gold
+points to your goal. The green line follows a route you've started. Inside,
+the map shows the room or coach yard instead of the road outside.
+
+Talk to a resident to hear a passing remark. The bubble stays over the
+speaker as you turn. Walk away, talk again or use Esc / B / Circle to
+dismiss it. Story scenes, services and decisions still wait for an answer.
+
+  CONTROLLER         XBOX                 PLAYSTATION          KEYBOARD / MOUSE
+  Move               Left stick           Left stick           WASD / arrows
+  Sprint             Click LS             Click L3             Hold Shift
+  Look or aim        Right stick          Right stick          Right-drag
+  Talk or take       A                    Cross                E / click
+  Weapon             X                    Square               X / left click
+  Draw / charge      Hold RT, release     Hold R2, release     Hold F, release
+  Target lock        Hold LT              Hold L2              Tab toggles
+  Change target      Flick right stick    Flick right stick    Alt + wheel
+  Dodge              B                    Circle               Q / Space
+  Jump               Y                    Triangle             Z
+  Guard              Hold RB              Hold R1              Hold G
+  Lunge              Guard + X            Guard + Square       G + E
+  Deflect            Click RS             Click R3             R
+  Class skill        LB                   L1                   C or 4
+  Follow / stop      D-pad Up             D-pad Up             Enter
+  Local map          View                 Touchpad             F1
+  Menu               Start                Options              Esc
+
+Tilt the stick lightly to walk slowly. Click it once while moving to
+sprint; click again or stop moving to ease off. You don't need to hold
+the stick button down. A / Cross also rolls if moving away from an
+interaction. When locked on, left and right circle the target. Release
+the trigger to return to free movement. On a map or menu, use the stick
+or D-pad, A / Cross to confirm, and B / Circle to go back.
+
+THE THREE FIRST QUESTS
+  Rogue    The Hushbell   /   Kestrel, Fox Post (west past the yard)
+           Hold the right trigger for a shoulder view. Aim with the
+           right stick, or hold the left trigger to focus a target.
+           Release the right trigger to fire one arrow. Dodge to cancel.
+           Draw at least halfway from four metres or more to drop the
+           dispatch. Pick it up to learn Leaf Veil. Your knife comes out
+           at close range with X / Square. The trigger always draws a bow.
+
+  Warrior  Hold the Line   /   Halla, Watch Yard (west past the horse)
+           Your opponent waits for you to raise your shield. Face him,
+           block his rush, then drop guard and use your sword. Earn
+           Shield Bash. Strike while the blade glints to follow up.
+           No spells, mana, or magical counters.
+
+  Wizard   Two Cold Hearths   /   Orin, Starwell (east of Hearthcross)
+           Begin with free basic staff bolts. Fire one into each cold
+           hearth. Once sworn, charge the staff or use Rowan Ward to
+           catch enemy bolts. Your first spell is Starfall.
+           Spell controls: D-pad Left / 1   Starfall
+                           D-pad Down / 2   Rimebloom (Frostkeeper)
+                           D-pad Right / 3  Stormchain (Stormcaller)
+
+TALENTS
+Open Field Kit > Talents to spend a point after your oath and again at
+levels 3 and 5. Follow a branch down or take the first talent of each.
+You can refund your selections for free outside combat. Confirm the
+refund a second time. Only learned spells appear on the field.
+
+  Rogue     Longbow / Night runner     Range and draw / stealth and knife
+  Warrior   Swordmaster / Bulwark       Sword combos / armor and bash
+  Wizard    Frostkeeper / Stormcaller   Defensive frost / lightning
+
+PRACTICE AND TRAVEL
+Field Kit > Training (F3) offers the class quest until you earn your skill.
+Then practice attacks, charge, your new skill, and a dodge. Free practice
+and sparring use your real outfit and learned abilities without spending
+health or supplies. Esc or Start opens Resume, Start over and Leave yard.
+See Field Guide for your current controls. Use Options to change bindings
+or audio. V cycles the camera. The wheel zooms. Shift-click walks to a
+point. Steer to stop an automatic route. F11 toggles full screen.
+
+Help Bram at Smith's Bend, then take the Wickstone and open his chest.
+Meet Sela, clear the east trail, ring the bell and light North Watch.
+Beyond the Hollow Stag lies the sunstar. Bring it to Bram's forge inside
+Birchwatch. Use the gate to enter, and interact at each house's door.
+The town has fourteen interiors and eight caravan arrival yards.
+
+SAVE FILES
+Each class has an independent autosave. Continue loads the most recently
+saved journey. Class journeys lets you switch. Completed objectives, talent
+choices and equipment persist. Interrupted trials and fights restart.
+Start a trial to checkpoint at your mentor. This edition saves to
+%APPDATA%\The Hollow Throne - Goldmere - Wayfinders.
+It does not import or overwrite First Oath or Wayhome saves.
+
+Built with Godot Engine 4.8. Engine and audio credits: Notices.
