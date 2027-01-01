@@ -1,21 +1,51 @@
 THE HOLLOW THRONE    /    GOLDMERE
-WAYHOME    -    WAYFINDERS
+WAYHOME    -    SKYROADS
 
-Windows 64-bit: click Download game, then open Wayfinders.exe. The
-portable release contains the full game. No install, account, separate
-asset pack, Godot download or internet connection is needed to play.
-If using the ZIP, extract it first. Your saves stay on this PC.
+Windows 64-bit: click Download game, then open Skyroads.exe. The file
+contains the full game. If using the ZIP, extract it first. No install,
+account, Godot download or internet connection is needed to play. Your
+saves stay on this PC.
+
+Already played Paths? Choose Bring over Paths before starting a new
+journey. If you have no Paths heroes, you can bring over Wayfinders
+instead. Copies stay on this PC. The original saves are not changed.
+New heroes arrive by a flight over the Lantern Road. Press Space,
+Enter, A / Cross or click to skip straight to Fen.
+
+CREATING A HERO
+Choose a class, then name your traveler and try different looks on the
+turning model. Leave the original colors and build for the familiar hero.
+Use the arrows or D-pad to change features. Start confirms on a controller.
+To change a returning hero, open Class journeys, highlight their class
+and press C or X / Square. Editing appearance keeps the journey intact.
 
 FIND YOUR MENTOR
-Ask Fen about the road after choosing your class. You're in Hearthcross
-on the southern edge of Goldmere, in the kingdom of Aurelmont. Follow
-your mentor's directions or choose Lead the way. Enter or D-pad Up
-starts and stops the walk. Move the stick or use WASD to take over.
+Your trainer is in Hearthcross, not Birchwatch. Ask Fen for directions
+or choose Guide me to walk there. Enter or D-pad Up starts and stops the
+walk. Move the stick or use WASD to take over. Field Kit > Training can
+guide you back if you change quests. At Redleaf Gate, use E / A / Cross
+to visit Birchwatch even if you have not trained.
+
+Pass your trainer's trial for a class skill and your first talent point.
+Choose a talent right away or spend it later in Field Kit > Talents.
+Rescue Bram at Smith's Bend for XP. You can level before training, too:
+your points for those levels become available when you take your oath.
 
 The top-left map faces north. The white arrow shows your position and
-heading, cyan dots are people, white doorways mark entrances and gold
-points to your goal. The green line follows a route you've started. Inside,
-the map shows the room or coach yard instead of the road outside.
+heading, cyan dots are people and white doorways mark entrances. Grey
+territory fills with colour as you explore. Each class keeps its own map.
+Gold shows the tracked quest area; a chevron points to it off the edge.
+The green line follows a route you've started. Inside, the map shows the
+room or coach yard instead of the road outside.
+
+Open Map or Quests with M or J, or choose Quests in the Field Kit.
+Switch tabs with LB / RB, L1 / R1 or Q / E. Select a quest, then press
+Enter / A / Cross to track it without walking. Confirm again to see
+its search area rather than an exact spot. On the map,
+pan with the left stick or drag; zoom with the right stick or wheel.
+Y / Triangle / R recentres the map. Use D-pad or arrows to choose a stop
+and confirm to walk, or click its marker. The map pauses combat.
+If J is bound to another action, use F2 for quests. Ctrl+M mutes sound.
 
 Talk to a resident to hear a passing remark. The bubble stays over the
 speaker as you turn. Walk away, talk again or use Esc / B / Circle to
@@ -37,7 +67,9 @@ dismiss it. Story scenes, services and decisions still wait for an answer.
   Deflect            Click RS             Click R3             R
   Class skill        LB                   L1                   C or 4
   Follow / stop      D-pad Up             D-pad Up             Enter
-  Local map          View                 Touchpad             F1
+  Ability slots      D-pad Left/Down/Right                     1 / 2 / 3
+  Local map          View                 Touchpad             M or F1
+  Quest log          View then RB         Touchpad then R1     J
   Menu               Start                Options              Esc
 
 Tilt the stick lightly to walk slowly. Click it once while moving to
@@ -47,6 +79,17 @@ interaction. When locked on, left and right circle the target. Release
 the trigger to return to free movement. On a map or menu, use the stick
 or D-pad, A / Cross to confirm, and B / Circle to go back.
 
+SWIMMING
+Walk down the open bank just west of Lantern Bridge. Keep moving with
+WASD or the left stick to wade, swim and climb out on the other side.
+You can take your time in the water. Return to shore to follow a route.
+
+FIGHTING SEASONED FOES
+Watch your opponent's movement. Tougher foes can guard against repeated
+basic attacks and counter a flurry. Try a charged attack or class skill.
+Time a dodge through a hit or block it to expose your opponent. Strike
+while the gold line under its health bar lasts for extra damage.
+
 THE THREE FIRST QUESTS
   Rogue    The Hushbell   /   Kestrel, Fox Post (west past the yard)
            Hold the right trigger for a shoulder view. Aim with the
@@ -55,6 +98,9 @@ THE THREE FIRST QUESTS
            Draw at least halfway from four metres or more to drop the
            dispatch. Pick it up to learn Leaf Veil. Your knife comes out
            at close range with X / Square. The trigger always draws a bow.
+           Press Jump again in midair for a second leap. With Acrobat's
+           Air Dash, dodge while airborne. Once you learn Skyshot, tap
+           attack in the air to hang, fire and earn another dash.
 
   Warrior  Hold the Line   /   Halla, Watch Yard (west past the horse)
            Your opponent waits for you to raise your shield. Face him,
@@ -66,19 +112,33 @@ THE THREE FIRST QUESTS
            Begin with free basic staff bolts. Fire one into each cold
            hearth. Once sworn, charge the staff or use Rowan Ward to
            catch enemy bolts. Your first spell is Starfall.
-           Spell controls: D-pad Left / 1   Starfall
-                           D-pad Down / 2   Rimebloom (Frostkeeper)
-                           D-pad Right / 3  Stormchain (Stormcaller)
 
 TALENTS
-Open Field Kit > Talents to spend a point after your oath and again at
-levels 3 and 5. Follow a branch down or take the first talent of each.
-You can refund your selections for free outside combat. Confirm the
-refund a second time. Only learned spells appear on the field.
+Open Talents after your class quest. Each class has three trees. Spend
+a point for your oath and one for each level after the first, up to 10.
+Follow one tree to its final move or mix trees. You need a talent in
+the preceding row of the same tree to advance. Try a different build
+with a free refund outside combat.
 
-  Rogue     Longbow / Night runner     Range and draw / stealth and knife
-  Warrior   Swordmaster / Bulwark       Sword combos / armor and bash
-  Wizard    Frostkeeper / Stormcaller   Defensive frost / lightning
+Equip learned moves in three slots. From left to right, use 1, 2, 3
+or D-pad Left, Down, Right. Your class skill stays on C / LB / L1.
+A gold ring counts down a temporary effect, like the window to recover
+mana by shattering frozen enemies after Absolute Zero. The dark sweep
+shows how long before you can use the move again.
+Select an equipped move again to shift it to the next slot, or select
+a slot to cycle through your moves. Forget a talent with Delete or
+X / Square. Confirm a second time. Forget deeper talents first.
+
+  Rogue     Marksman rains arrows. Shadow vanishes between strikes.
+            Acrobat can dodge in midair and dive onto enemies.
+  Warrior   Blademaster spins through a crowd. Bulwark counters from
+            behind a shield. Warlord builds Rage and spends it on attacks.
+  Wizard    Frostkeeper freezes and shatters. Stormcaller blinks through
+            lightning. Starweaver pulls enemies into a falling meteor.
+
+Keep exploring after the forge. The Briar Mite, Cinder Bat and Hollow
+Stag return stronger after you leave the area for a while. Defeating
+them again earns XP without restarting quests.
 
 PRACTICE AND TRAVEL
 Field Kit > Training (F3) offers the class quest until you earn your skill.
@@ -100,7 +160,10 @@ Each class has an independent autosave. Continue loads the most recently
 saved journey. Class journeys lets you switch. Completed objectives, talent
 choices and equipment persist. Interrupted trials and fights restart.
 Start a trial to checkpoint at your mentor. This edition saves to
-%APPDATA%\The Hollow Throne - Goldmere - Wayfinders.
-It does not import or overwrite First Oath or Wayhome saves.
+%APPDATA%\The Hollow Throne - Goldmere - Skyroads.
+It does not overwrite Paths, Wayfinders, First Oath or Wayhome saves.
 
-Built with Godot Engine 4.8. Engine and audio credits: Notices.
+Built with Godot Engine 4.8. Engine, font and audio credits: Notices.
+Alegreya: Copyright 2011 The Alegreya Project Authors.
+Alegreya Sans: Copyright 2013 The Alegreya Sans Project Authors.
+Both typefaces are licensed under the SIL Open Font License 1.1.
